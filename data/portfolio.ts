@@ -1,0 +1,22 @@
+export type GalleryItem = { title: string; image: string; category?: string };
+export type PortfolioProject = { title: string; role?: string; description?: string; technologies?: string[]; images: GalleryItem[]; url?: string; kind?: 'design' };
+
+export const credentials = [
+  { name: 'Cisco Certified Support Technician — Networking', id: 'cba28d71-3457-4ab0-ad5e-08c36cd0c9b9' },
+  { name: 'CyberOps Associate', id: '41de476e-f0ed-40fe-88ac-3955b546677e' },
+  { name: 'DevNet Associate', id: '01ecf7c3-bdd4-4abd-9225-0c1f9ee19325' },
+  { name: 'Linux Essentials', id: 'c0ab53bc-2935-4009-8e3f-165230fee4fc' },
+  { name: 'Microsoft Security, Compliance, and Identity Fundamentals', id: '837872f7-1f89-4fcb-aee2-d6008ae03f1f' },
+  { name: 'PMI Project Management Ready', id: '3792bed9-ab4a-4e91-b3a9-550cec2fef03' },
+];
+
+export const projects: PortfolioProject[] = [
+  { title: 'BioSnap: An Intelligent Biodiversity Inventory', role: 'Frontend Developer | QA', description: 'A web and mobile biodiversity inventory system designed to document the flora and fauna of Marikina City. Includes image recognition, interactive maps, species inventory management, and citizen submissions.', technologies: ['Next.js', 'JavaScript'], url: 'https://www.biosnapph.site/', images: ['biosnap_1.png', 'biosnap_2.png', 'biosnap_3.png'].map((file, i) => ({ title: `BioSnap screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
+  { title: "PixelCore’s Cocoir Store", role: 'Frontend Developer | Database Designer', description: 'An e-commerce website for cocoir products with client-side and server-side functionality. Users can create accounts, browse products, and complete checkouts.', technologies: ['Next.js', 'JSX', 'CSS', 'MySQL', 'XAMPP'], images: [{ title: 'Cocoir store', image: '/pictures/projects/cocoir.png' }] },
+  { title: "Pokémon’s E-Commerce Website", role: 'Frontend Developer', description: 'A Pokémon-themed e-commerce website that allows users to register, log in, and browse products.', technologies: ['Next.js', 'JSX', 'CSS', 'MySQL', 'XAMPP'], url: 'https://binibirocha.github.io/registration-logIn/main.html', images: ['pokemon_1.png', 'pokemon_2.png'].map((file, i) => ({ title: `Pokémon store screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
+  { title: 'WhoopsieLoops', role: 'Frontend Developer', description: 'A static website for a small business showcasing its available products.', technologies: ['HTML', 'CSS'], images: ['whoopsie_1.png', 'whoopsie_2.png', 'whoopsie_3.png', 'whoopsie_4.png'].map((file, i) => ({ title: `WhoopsieLoops screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
+];
+
+export const designWorks: PortfolioProject[] = [
+  ['Aliencar FEU', 'aliencar_feu.png', 'Illustration'], ['Beyond the Surface', 'Beyond the Surface_.png', 'Illustration'], ['Birthday Invitation', 'birthday_invite.png', 'Invitation'], ['Cooky', 'cooky.png', 'Illustration'], ['Drool', 'drool.png', 'Illustration'], ['Exhibit', 'exhibit.png', 'Event graphic'], ['Healband', 'healband.png', 'Brand design'], ['Healband logo', 'healband_logo.png', 'Logo'], ['Project poster', 'proj_poster.png', 'Poster'], ['SafeRx poster', 'SafeRx_poster.png', 'Poster'], ['Sleeppls', 'sleeppls.png', 'Illustration'], ['Star', 'star.png', 'Illustration'], ['Wedding invitation', 'wedding.png', 'Invitation'],
+].map(([title, file, category]) => ({ title, kind: 'design' as const, images: [{ title, category, image: `/pictures/graphic design/${encodeURIComponent(file)}` }] }));
