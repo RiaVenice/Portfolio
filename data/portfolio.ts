@@ -17,6 +17,17 @@ export const projects: PortfolioProject[] = [
   { title: 'WhoopsieLoops', role: 'Frontend Developer', description: 'A static website for a small business showcasing its available products.', technologies: ['HTML', 'CSS'], images: ['whoopsie_1.png', 'whoopsie_2.png', 'whoopsie_3.png', 'whoopsie_4.png'].map((file, i) => ({ title: `WhoopsieLoops screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
 ];
 
-export const designWorks: PortfolioProject[] = [
-  ['Aliencar FEU', 'aliencar_feu.png', 'Illustration'], ['Beyond the Surface', 'Beyond the Surface_.png', 'Illustration'], ['Birthday Invitation', 'birthday_invite.png', 'Invitation'], ['Cooky', 'cooky.png', 'Illustration'], ['Drool', 'drool.png', 'Illustration'], ['Exhibit', 'exhibit.png', 'Event graphic'], ['Healband', 'healband.png', 'Brand design'], ['Healband logo', 'healband_logo.png', 'Logo'], ['Project poster', 'proj_poster.png', 'Poster'], ['SafeRx poster', 'SafeRx_poster.png', 'Poster'], ['Sleeppls', 'sleeppls.png', 'Illustration'], ['Star', 'star.png', 'Illustration'], ['Wedding invitation', 'wedding.png', 'Invitation'],
-].map(([title, file, category]) => ({ title, kind: 'design' as const, images: [{ title, category, image: `/pictures/graphic design/${encodeURIComponent(file)}` }] }));
+const artwork = (title: string, file: string, category: string, folder = 'graphic design'): PortfolioProject => ({
+  title,
+  kind: 'design',
+  images: [{ title, category, image: `/pictures/${folder}/${encodeURIComponent(file)}` }],
+});
+
+export const designCategories: { slug: string; title: string; works: PortfolioProject[] }[] = [
+  { slug: 'drawings', title: 'Drawings', works: [artwork('Sleeppls', 'sleeppls.png', 'Drawing'), artwork('Drool', 'drool.png', 'Drawing'), artwork('Aliencar FEU', 'aliencar_feu.png', 'Drawing'), artwork('Cooky', 'cooky.png', 'Drawing')] },
+  { slug: 'posters', title: 'Posters', works: [artwork('SafeRx', 'SafeRx_poster.png', 'Poster'), artwork('Healband', 'healband.png', 'Poster'), artwork('Beyond the Surface', 'Beyond the Surface_.png', 'Poster')] },
+  { slug: 'logos', title: 'Logo', works: [artwork('Healband Logo', 'healband_logo.png', 'Logo')] },
+  { slug: 'invitations', title: 'Invitations', works: [artwork('Birthday Invitation', 'birthday_invite.png', 'Invitation'), artwork('Wedding Invitation', 'wedding.png', 'Invitation')] },
+  { slug: 'frames', title: 'Frames', works: [artwork('WMA Research Colloquium Frame', 'wma_frame.png', 'University event frame', 'projects'), artwork('BA Research Colloquium Frame', 'ba_frame.png', 'University event frame', 'projects'), artwork('Frames in use at the university', 'frame_used.jpg', 'Posted and used by the university', 'projects')] },
+  { slug: 'other-work', title: 'Other Work', works: [artwork('Exhibit', 'exhibit.png', 'Event graphic'), artwork('Project Poster', 'proj_poster.png', 'Poster'), artwork('Star', 'star.png', 'Illustration')] },
+];

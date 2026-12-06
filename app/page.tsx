@@ -7,16 +7,16 @@ export default function Home() {
   return <main className="home-page">
     <section className="hero">
       <div className="hero-grain" />
-      <div className="hero-portrait"><Image src="/pictures/ria-portrait.png" alt="Portrait of Ria Venice Cruz" fill priority sizes="(max-width: 620px) 58vw, 400px" /></div>
+      <Reveal className="hero-portrait" delay={0.25}><Image src="/pictures/me_chair.png" alt="Portrait of Ria Venice Cruz seated on a chair" fill priority sizes="(max-width: 620px) 58vw, 400px" /></Reveal>
       <div className="hero-content">
         <Reveal className="signature">Ria Cruz’s</Reveal>
-        <Reveal delay={0.1}><h1 className="hero-title">PORTFOLIO<span className="hero-period">.</span></h1></Reveal>
-        <Reveal delay={0.2}><p className="hero-subtitle">A little bit of code, a little bit of creativity.</p></Reveal>
-        <Reveal delay={0.3} className="hero-actions">
+        <Reveal delay={0.15} className="hero-title-reveal"><h1 className="hero-title">PORTFOLIO<span className="hero-period">.</span></h1></Reveal>
+        <Reveal delay={0.3} className="hero-subtitle-reveal"><p className="hero-subtitle">Imagine & Create</p></Reveal>
+        <Reveal delay={0.45} className="hero-actions">
           <Link className="button button-dark" href="/projects">Explore my work <ArrowUpRight size={17} /></Link>
-          <div className="social-links"><a aria-label="LinkedIn profile" href="https://www.linkedin.com/in/ria-cruz-aa9492400" target="_blank" rel="noreferrer"><Linkedin /></a><a aria-label="GitHub profile" href="https://github.com/RiaVenice" target="_blank" rel="noreferrer"><Github /></a></div>
         </Reveal>
       </div>
+      <div className="hero-social social-links"><a aria-label="LinkedIn profile" href="https://www.linkedin.com/in/ria-cruz-aa9492400" target="_blank" rel="noreferrer"><Linkedin /></a><a aria-label="GitHub profile" href="https://github.com/RiaVenice" target="_blank" rel="noreferrer"><Github /></a></div>
       <div className="hero-note"><Sparkles size={17} /> FRONTEND · QA · DESIGN</div>
       <Link className="scroll-cue" href="/about" aria-label="Learn more about Ria"><ArrowDown size={17} /></Link>
       <span className="hero-side-label">SELECTED WORK · 2026</span>
