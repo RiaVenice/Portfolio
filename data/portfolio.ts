@@ -13,7 +13,7 @@ export const credentials = [
 export const projects: PortfolioProject[] = [
   { title: 'BioSnap: An Intelligent Biodiversity Inventory', role: 'Frontend Developer | QA', description: 'A web and mobile biodiversity inventory system designed to document the flora and fauna of Marikina City. Includes image recognition, interactive maps, species inventory management, and citizen submissions.', technologies: ['Next.js', 'JavaScript'], url: 'https://www.biosnapph.site/', images: ['biosnap_1.png', 'biosnap_2.png', 'biosnap_3.png'].map((file, i) => ({ title: `BioSnap screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
   { title: "PixelCore’s Cocoir Store", role: 'Frontend Developer | Database Designer', description: 'An e-commerce website for cocoir products with client-side and server-side functionality. Users can create accounts, browse products, and complete checkouts.', technologies: ['Next.js', 'JSX', 'CSS', 'MySQL', 'XAMPP'], images: [{ title: 'Cocoir store', image: '/pictures/projects/cocoir.png' }] },
-  { title: "Pokémon’s E-Commerce Website", role: 'Frontend Developer', description: 'A Pokémon-themed e-commerce website that allows users to register, log in, and browse products.', technologies: ['Next.js', 'JSX', 'CSS', 'MySQL', 'XAMPP'], url: 'https://binibirocha.github.io/registration-logIn/main.html', images: ['pokemon_1.png', 'pokemon_2.png'].map((file, i) => ({ title: `Pokémon store screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
+  { title: "Pokémon’s E-Commerce Website", role: 'Frontend Developer', description: 'A Pokémon-themed e-commerce website that allows users to register, log in, and browse products.', technologies: ['HTML', 'CSS', 'JavaScript', 'Git', 'GitHub'], url: 'https://binibirocha.github.io/registration-logIn/main.html', images: ['pokemon_1.png', 'pokemon_2.png'].map((file, i) => ({ title: `Pokémon store screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
   { title: 'WhoopsieLoops', role: 'Frontend Developer', description: 'A static website for a small business showcasing its available products.', technologies: ['HTML', 'CSS'], images: ['whoopsie_1.png', 'whoopsie_2.png', 'whoopsie_3.png', 'whoopsie_4.png'].map((file, i) => ({ title: `WhoopsieLoops screenshot ${i + 1}`, image: `/pictures/projects/${file}` })) },
 ];
 
@@ -23,11 +23,11 @@ const artwork = (title: string, file: string, category: string, folder = 'graphi
   images: [{ title, category, image: `/pictures/${folder}/${encodeURIComponent(file)}` }],
 });
 
-export const designCategories: { slug: string; title: string; works: PortfolioProject[] }[] = [
+export const designCategories: { slug: string; title: string; description?: string; works: PortfolioProject[] }[] = [
   { slug: 'drawings', title: 'Drawings', works: [artwork('Sleeppls', 'sleeppls.png', 'Drawing'), artwork('Drool', 'drool.png', 'Drawing'), artwork('Aliencar FEU', 'aliencar_feu.png', 'Drawing'), artwork('Cooky', 'cooky.png', 'Drawing')] },
   { slug: 'posters', title: 'Posters', works: [artwork('SafeRx', 'SafeRx_poster.png', 'Poster'), artwork('Healband', 'healband.png', 'Poster'), artwork('Beyond the Surface', 'Beyond the Surface_.png', 'Poster')] },
-  { slug: 'logos', title: 'Logo', works: [artwork('Healband Logo', 'healband_logo.png', 'Logo')] },
+  { slug: 'logos', title: 'Logos', works: [artwork('Healband Logo', 'healband_.png', 'Logo'), artwork('Mellow', 'mellow.png', 'Logo'), artwork('Ovyra', 'ovyra.png', 'Logo')] },
   { slug: 'invitations', title: 'Invitations', works: [artwork('Birthday Invitation', 'birthday_invite.png', 'Invitation'), artwork('Wedding Invitation', 'wedding.png', 'Invitation')] },
   { slug: 'frames', title: 'Frames', works: [artwork('WMA Research Colloquium Frame', 'wma_frame.png', 'University event frame', 'projects'), artwork('BA Research Colloquium Frame', 'ba_frame.png', 'University event frame', 'projects'), artwork('Frames in use at the university', 'frame_used.jpg', 'Posted and used by the university', 'projects')] },
-  { slug: 'other-work', title: 'Other Work', works: [artwork('Exhibit', 'exhibit.png', 'Event graphic'), artwork('Project Poster', 'proj_poster.png', 'Poster'), artwork('Star', 'star.png', 'Illustration')] },
+  { slug: 'other-work', title: 'PowerPoint Slides', description: 'Presentation slides created for a TICaP event.', works: [artwork('Exhibit Booth', 'exhibit.png', 'TICaP event slide'), artwork('Project Poster', 'proj_poster.png', 'TICaP event slide'), artwork('Star Night', 'star.png', 'TICaP event slide')] },
 ];
