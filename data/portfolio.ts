@@ -24,7 +24,7 @@ const artwork = (title: string, file: string, category: string, folder = 'graphi
 });
 
 export const designCategories: { slug: string; title: string; description?: string; works: PortfolioProject[] }[] = [
-  { slug: 'drawings', title: 'Drawings', works: [artwork('Sleeppls', 'sleeppls.png', 'Drawing'), artwork('Drool', 'drool.png', 'Drawing'), artwork('Aliencar FEU', 'aliencar_feu.png', 'Drawing'), artwork('Cooky', 'cooky.png', 'Drawing')] },
+  { slug: 'drawings', title: 'Drawings', works: [artwork('Sleep please', 'sleeppls.jpg', 'Drawing'), artwork('Uhh...', 'drool.jpg', 'Drawing'), artwork('Aliencar FEU', 'aliencar.jpg', 'Drawing'), artwork('Accept Me', 'cooky.jpg', 'Drawing'), artwork('Yumi', 'yumi.jpg', 'Drawing'), artwork('FEU Seal', 'feu_seal.jpg', 'Drawing')] },
   { slug: 'posters', title: 'Posters', works: [artwork('SafeRx', 'SafeRx_poster.png', 'Poster'), artwork('Healband', 'healband.png', 'Poster'), artwork('Beyond the Surface', 'Beyond the Surface_.png', 'Poster')] },
   { slug: 'logos', title: 'Logos', works: [artwork('Healband Logo', 'healband_.png', 'Logo'), artwork('Mellow', 'mellow.png', 'Logo'), artwork('Ovyra', 'ovyra.png', 'Logo')] },
   { slug: 'invitations', title: 'Invitations', works: [artwork('Birthday Invitation', 'birthday_invite.png', 'Invitation'), artwork('Wedding Invitation', 'wedding.png', 'Invitation')] },
